@@ -2,7 +2,7 @@
 
 # DRDC Admin Studio
 
-Built by [@aashu1356-netizen](https://github.com/aashu1356-netizen) for **DRDC**. [Follow the developer](https://github.com/aashu1356-netizen) [Support](mailto:support@drdc.in)
+Built by [@aashudrdc](https://github.com/aashudrdc) for **DRDC**. [Follow the developer](https://github.com/aashudrdc) [Support](mailto:support@drdc.in)
 
 Start with `/admin`. Describe the company, its website and the work the team does every day. The assistant asks up to three questions at a time, picks a matching workflow and uses the answers to build in your project. You can answer in English, Hindi or Hinglish.
 
@@ -25,10 +25,10 @@ On GitHub, open a linked ZIP or JSON and use **Download raw file** if the downlo
 
 ### Claude Code installation from GitHub
 
-Run these commands in a terminal. The source is [aashu1356-netizen/drdc-admin-studio](https://github.com/aashu1356-netizen/drdc-admin-studio).
+Run these commands in a terminal. The source is [aashudrdc/drdc-admin-studio](https://github.com/aashudrdc/drdc-admin-studio).
 
 ```sh
-claude plugin marketplace add aashu1356-netizen/drdc-admin-studio
+claude plugin marketplace add aashudrdc/drdc-admin-studio
 claude plugin install drdc@drdc-tools
 ```
 
