@@ -1,0 +1,13 @@
+{
+  "name": "drdc-tools",
+  "owner": {
+    "name": "DRDC"
+  },
+  "plugins": [
+    {
+      "name": "drdc",
+      "source": "./plugins/drdc",
+      "description": "Guided admin and CMS development with seven workflows, 100 profiles and six focused specialists."
+    }
+  ]
+}

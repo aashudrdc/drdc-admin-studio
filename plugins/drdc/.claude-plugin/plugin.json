@@ -1,0 +1,9 @@
+{
+  "name": "drdc",
+  "description": "Build client-branded admin panels and custom CMS projects from an adaptive interview. Includes seller workflows and targeted testing.",
+  "version": "1.0.0",
+  "author": {
+    "name": "DRDC",
+    "email": "support@drdc.in"
+  }
+}
