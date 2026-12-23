@@ -2,7 +2,7 @@
 
 Ask in small rounds, then wait. Start with the first unresolved group. For each choice offer a recommendation and a free-text alternative. Reuse a DRDC Studio JSON brief if provided. Do not ask users to fill a giant questionnaire or choose from 100 unfamiliar names.
 
-1. **Business.** “Company aur project ka naam kya hai? Website chal rahi hai to public link share karein, ya naya project batayein. Roz admin kholte hi team kaun se 2–3 kaam karegi?”
+1. **Business.** “What is the name of the company and project? If the website is live, share its public link, or say it is a new project. Which 2–3 tasks will the team do first each day in the admin?”
 2. **Who and what.** Ask who owns the project, who operates it, whether data belongs to one company, departments, branches or sellers, and which records must stay separate. Ask what they currently do manually and what success would look like.
 3. **Starting point.** Match the profile from `catalog.md` or `assets/profiles.json` in the admin skill. Read only the chosen JSON row. Ask its specific question and offer two or three relevant views. If asked for all defaults, show the first ten choices. If the user says “choose for me”, explain the chosen view in a sentence. Ask for sample field names, required filters, statuses, bulk actions, and exception handling. Use fictional examples.
 4. **Brand and experience.** Confirm the authorised logo, colours or website styling, Hindi/English needs, desktop/mobile usage, desired density, left navigation or top navigation, dark mode, motion and accessible controls. Show a compact sample or wireframe if direction is unclear. Do not copy another company's assets.

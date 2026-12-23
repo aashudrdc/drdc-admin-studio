@@ -55,8 +55,8 @@ If there is a conflict, review the existing file and compare your changes before
 ## Try a real workflow
 
 ```text
-/admin Plot sales ke liye Hindi aur English mein admin chahiye.
-Lead assignment, site visit aur booking hold ka option ho.
+/admin I need an admin panel for plot sales, in Hindi and English.
+Include lead assignment, site visits and a booking hold option.
 ```
 
 The assistant can start from **011 Residential plots** and ask who can hold a plot, how long a hold lasts and which contact details an agent may see.
